@@ -1,25 +1,25 @@
 class Sunstack < Formula
   desc "Lint repository documents and execute native Sunstack checks"
   homepage "https://github.com/ShravanSunder/sunstack-tools"
-  version "0.22.2"
+  version "0.22.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.2/sunstack-aarch64-apple-darwin.tar.gz"
-      sha256 "923720c3f072d662de104487ae92356ccac0d617dfeadd3a1bb39a673d68f3be"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.3/sunstack-aarch64-apple-darwin.tar.gz"
+      sha256 "b9253463de2b988f682ed7477630a2729aec58a196c6e0ed4ec901a828352e78"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.2/sunstack-x86_64-apple-darwin.tar.gz"
-      sha256 "891290401a7ea00ae54f47896fb4292a290029e153bf1ae0d80877caf51a659e"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.3/sunstack-x86_64-apple-darwin.tar.gz"
+      sha256 "0e968e6b6f29f77af149c97ffd5f6d30532ab0d8348f8a8ed71d116f72c05762"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.2/sunstack-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "bca1cc8b1c5456056382530feeb9914e825e13c022c84146d0de652f5c394408"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.3/sunstack-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5e9df41c8e0f33964f97296ecdac3fb97f92db71f4734207ede78995d092954c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.2/sunstack-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "43d9e8507e41e5164d673a934dd878a721c4a612057f78ab9295f178a903fb2d"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.3/sunstack-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "154526bc9f47397b18cac79e1fd4d29b73f347a6882d150a8465b585c2bdbbd3"
     end
   end
   license "MIT"

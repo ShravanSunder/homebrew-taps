@@ -1,25 +1,25 @@
 class Sunstack < Formula
   desc "Lint repository documents and execute native Sunstack checks"
   homepage "https://github.com/ShravanSunder/sunstack-tools"
-  version "0.22.3"
+  version "0.22.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.3/sunstack-aarch64-apple-darwin.tar.gz"
-      sha256 "b9253463de2b988f682ed7477630a2729aec58a196c6e0ed4ec901a828352e78"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.4/sunstack-aarch64-apple-darwin.tar.gz"
+      sha256 "ab78c57c4b7847a7323291d65537233024a79cdb9f66a45f9e3d573208e02f78"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.3/sunstack-x86_64-apple-darwin.tar.gz"
-      sha256 "0e968e6b6f29f77af149c97ffd5f6d30532ab0d8348f8a8ed71d116f72c05762"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.4/sunstack-x86_64-apple-darwin.tar.gz"
+      sha256 "f4903cbbfa38afe99a8f96fd6ebd55f4c08a866dada41b73bc582d3e7f39675e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.3/sunstack-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5e9df41c8e0f33964f97296ecdac3fb97f92db71f4734207ede78995d092954c"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.4/sunstack-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3aef0758d10173fbc5c3b0288ed7ec0de3e180f6c557e5c7eb9b13f6ba734eaf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.3/sunstack-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "154526bc9f47397b18cac79e1fd4d29b73f347a6882d150a8465b585c2bdbbd3"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.4/sunstack-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "b2906655e4675f13717bf7679cfa2902fdc752a71ffeedbb0e851e74750b5cb8"
     end
   end
   license "MIT"

@@ -1,25 +1,25 @@
 class Sunstack < Formula
   desc "Lint repository documents and execute native Sunstack checks"
   homepage "https://github.com/ShravanSunder/sunstack-tools"
-  version "0.22.4"
+  version "0.23.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.4/sunstack-aarch64-apple-darwin.tar.gz"
-      sha256 "ab78c57c4b7847a7323291d65537233024a79cdb9f66a45f9e3d573208e02f78"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.23.0/sunstack-aarch64-apple-darwin.tar.gz"
+      sha256 "f2353bd6c31292b4c7977669b4c7b30d537182c66a948fbcdc43ba8279e9e6f4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.4/sunstack-x86_64-apple-darwin.tar.gz"
-      sha256 "f4903cbbfa38afe99a8f96fd6ebd55f4c08a866dada41b73bc582d3e7f39675e"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.23.0/sunstack-x86_64-apple-darwin.tar.gz"
+      sha256 "1b6bcc16bfe47bb8ebbf498fdc2e8d0743dbfa056a9c1c1a31cc03f97e7143ef"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.4/sunstack-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3aef0758d10173fbc5c3b0288ed7ec0de3e180f6c557e5c7eb9b13f6ba734eaf"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.23.0/sunstack-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "8c449f58accf4cac011b4d89dd598ec83d4595bce795b593e01b426bf3e942d6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.22.4/sunstack-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b2906655e4675f13717bf7679cfa2902fdc752a71ffeedbb0e851e74750b5cb8"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.23.0/sunstack-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8d490941dfddc24c5fbc2e8c6d5a8612118b7bda7441ab5d1df81dfc6d0b4e03"
     end
   end
   license "MIT"

@@ -1,25 +1,25 @@
 class Sunstack < Formula
   desc "Lint repository documents and execute native Sunstack checks"
   homepage "https://github.com/ShravanSunder/sunstack-tools"
-  version "0.23.0"
+  version "0.24.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.23.0/sunstack-aarch64-apple-darwin.tar.gz"
-      sha256 "f2353bd6c31292b4c7977669b4c7b30d537182c66a948fbcdc43ba8279e9e6f4"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.24.0/sunstack-aarch64-apple-darwin.tar.gz"
+      sha256 "fc1983155068ed2f97924d971e00ad5942b13e01e890841c1e678f4428459ccc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.23.0/sunstack-x86_64-apple-darwin.tar.gz"
-      sha256 "1b6bcc16bfe47bb8ebbf498fdc2e8d0743dbfa056a9c1c1a31cc03f97e7143ef"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.24.0/sunstack-x86_64-apple-darwin.tar.gz"
+      sha256 "70152e3186e855b6c55437450b486246593283562643050b3ffa738251df6246"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.23.0/sunstack-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8c449f58accf4cac011b4d89dd598ec83d4595bce795b593e01b426bf3e942d6"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.24.0/sunstack-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e0f15bcced8cd7096cb000fe6840341e849bd0a2b462c04d19ed835e4e80400f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.23.0/sunstack-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8d490941dfddc24c5fbc2e8c6d5a8612118b7bda7441ab5d1df81dfc6d0b4e03"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.24.0/sunstack-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "2fb96480aa9a2b6bcaf3d588da28457d3270148b95986a6f809384d2e880299e"
     end
   end
   license "MIT"

@@ -1,25 +1,25 @@
 class Sunstack < Formula
   desc "Lint repository documents and execute native Sunstack checks"
   homepage "https://github.com/ShravanSunder/sunstack-tools"
-  version "0.25.0"
+  version "0.25.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.25.0/sunstack-aarch64-apple-darwin.tar.gz"
-      sha256 "9594e961f876b06908270c5844660187c363be784e039735531d021a0be2d4dc"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.25.1/sunstack-aarch64-apple-darwin.tar.gz"
+      sha256 "37917cb36d4aa08041a3481d6f7191badbc5b72fdb401a80ba4be397c8b67071"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.25.0/sunstack-x86_64-apple-darwin.tar.gz"
-      sha256 "61278e6f8115ae847a24a6931a8427726daf2f729749ef2ae3edae8d6c474340"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.25.1/sunstack-x86_64-apple-darwin.tar.gz"
+      sha256 "17731fc3eab63342a87ccd95263cfad1c388ed7760cb9862cdcaf4cb0c05dd9d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.25.0/sunstack-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d8b450b71952bf693225cf5e870a865c09eb92716d93abd614e34c93aa627dc0"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.25.1/sunstack-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "069d324b6226f707d043ed7a11de73035c6dceb429ead6f41bc8ce31a1e67fc4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.25.0/sunstack-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "64184a577ec497da62492a6dba2e440b6ab255e851f9c00bcd3a3a6356f57239"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.25.1/sunstack-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0b178b597d51e66bcac1d7c1d9059867efc63267d47e583f862a140c71446034"
     end
   end
   license "MIT"

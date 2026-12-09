@@ -1,25 +1,25 @@
 class Sunstack < Formula
   desc "Lint repository documents and execute native Sunstack checks"
   homepage "https://github.com/ShravanSunder/sunstack-tools"
-  version "0.25.1"
+  version "0.26.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.25.1/sunstack-aarch64-apple-darwin.tar.gz"
-      sha256 "37917cb36d4aa08041a3481d6f7191badbc5b72fdb401a80ba4be397c8b67071"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.26.0/sunstack-aarch64-apple-darwin.tar.gz"
+      sha256 "16a787a198d6db60b819a3131da9d1133612b7baf1e700c43287508642d020b1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.25.1/sunstack-x86_64-apple-darwin.tar.gz"
-      sha256 "17731fc3eab63342a87ccd95263cfad1c388ed7760cb9862cdcaf4cb0c05dd9d"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.26.0/sunstack-x86_64-apple-darwin.tar.gz"
+      sha256 "ec496acf30c6b81c60dddf68ed94b814897685a22e6216d235d013c232bffc05"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.25.1/sunstack-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "069d324b6226f707d043ed7a11de73035c6dceb429ead6f41bc8ce31a1e67fc4"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.26.0/sunstack-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "80615b00a1a2f98680b12363d617a7d7cc73104b944260181f4fbc7a0e1f1b2f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.25.1/sunstack-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "0b178b597d51e66bcac1d7c1d9059867efc63267d47e583f862a140c71446034"
+      url "https://github.com/ShravanSunder/sunstack-tools/releases/download/v0.26.0/sunstack-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8a7ba6c5a5b65511db2300a1350173d9b12dfbe3ee742d4ac8b71d15a69b8692"
     end
   end
   license "MIT"

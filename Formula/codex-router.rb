@@ -1,9 +1,9 @@
 class CodexRouter < Formula
   desc "Local account and quota router for Codex CLI"
   homepage "https://github.com/ShravanSunder/codex-router"
-  # Source commit: 4a07569c12fa425b52993f8b92dc84a56db22023
-  url "https://github.com/ShravanSunder/codex-router/releases/download/v0.1.293/codex-router-v0.1.293-aarch64-apple-darwin.tar.gz"
-  sha256 "a2ae608b8033eb0738523c2f0bbe82a2e23fcb2658932e61dc1d77f02839332e"
+  # Source commit: f67bfd75139beaa69de20f2b656f2cdd07e901e7
+  url "https://github.com/ShravanSunder/codex-router/releases/download/v0.1.294/codex-router-v0.1.294-aarch64-apple-darwin.tar.gz"
+  sha256 "f628b47575be9ee9f956b72dc92f885f76a7a0bd642211493876fa91cec64a76"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
